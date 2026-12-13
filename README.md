@@ -29,7 +29,7 @@
       </td>
       <td align="center" width="200" style="padding: 24px 20px;">
         <h3>🎯</h3>
-        <b>2026 Goal</b><br/>
+        <b>2027 Goal</b><br/>
         <span style="font-size: 14px;">First Open Source<br/>Contribution</span>
        </td>
       <td align="center" width="200" style="padding: 24px 20px;">
