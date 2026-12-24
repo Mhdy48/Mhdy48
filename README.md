@@ -1,8 +1,8 @@
 # Mahdi Akhondi
 
-**Frontend Developer**
+**Web Developer**
 
-I build responsive web interfaces, from landing pages to dashboards. I focus on clear layouts and making each page easy to use across screen sizes.
+I build websites with a focus on usability, responsive design, and maintainable code.
 
 [Email](mailto:mhdy48924@gmail.com) · [Telegram](https://t.me/Lmhdy1909l)
 
