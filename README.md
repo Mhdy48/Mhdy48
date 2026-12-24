@@ -2,17 +2,14 @@
 
 **Frontend Developer**
 
-I build responsive web interfaces, from storefronts and landing pages to interactive dashboards.
+I build responsive web interfaces, from landing pages to dashboards. I focus on clear layouts and making each page easy to use across screen sizes.
 
 [Email](mailto:mhdy48924@gmail.com) · [Telegram](https://t.me/Lmhdy1909l)
 
-## Selected projects
-
-- **[Floria Store](https://github.com/Mhdy48/floria-store)** — Online storefront.
-- **[SkyLine Dashboard](https://github.com/Mhdy48/SkyLine-dashboard)** — Responsive airline dashboard with interactive charts.
-- **[Bento Social Dashboard](https://github.com/Mhdy48/bento-social-dashboard)** — Social media dashboard built with CSS Grid and Flexbox.
-- **[Kodenter](https://github.com/Mhdy48/kodenter)** — Responsive educational landing page built with semantic HTML and CSS.
-
 ## Skills
 
-HTML · CSS · JavaScript · Tailwind CSS · Git · GitHub
+<p><img src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" width="36" height="36"> <img src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" width="36" height="36"> <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" width="36" height="36"> <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" width="36" height="36"> <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" width="36" height="36"> <img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" alt="Tailwind CSS" width="36" height="36"></p>
+
+> Any fool can write code that a computer can understand. Good programmers write code that humans can understand.
+>
+> — Martin Fowler
