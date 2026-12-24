@@ -7,13 +7,13 @@
 <br/>
 
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/Mhdy84" width="110" style="border-radius: 50%; border: 3px solid white; box-shadow: 0 0 20px rgba(30,42,94,0.5);" />
+  <img src="https://github.com/Mhdy48.png?size=220" width="110" style="border-radius: 50%; border: 3px solid white; box-shadow: 0 0 20px rgba(30,42,94,0.5);" />
 </div>
 
 <h2 align="center" style="font-weight: 400; margin: 0;">Mahdi Akhondi</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=2500&pause=500&color=8892B0&center=true&vCenter=true&width=350&lines=web+developer+in+progress;backend+focused;learner+for+life" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=17&duration=2500&pause=500&color=8892B0&center=true&vCenter=true&width=350&lines=Frontend+Developer;Responsive+web+interfaces" alt="Frontend Developer building responsive web interfaces" />
 </p>
 
 <br/>
@@ -43,16 +43,23 @@
 
 <br/>
 
+## Selected projects
+
+- [Floria Store](https://github.com/Mhdy48/floria-store) — an HTML storefront project.
+- [SkyLine Dashboard](https://github.com/Mhdy48/SkyLine-dashboard) — a responsive airline dashboard with Tailwind CSS, JavaScript, and interactive charts.
+- [Bento Social Dashboard](https://github.com/Mhdy48/bento-social-dashboard) — a responsive dashboard built with CSS Grid and Flexbox.
+- [Kodenter](https://github.com/Mhdy48/kodenter) — an educational landing page built with semantic HTML and CSS.
+
 <!-- 📊 آمار با کاور مدرن -->
 <h3 align="center">📈 GitHub Analytics</h3>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mhdy84&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" width="45%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mhdy84&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=58A6FF" width="44%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mhdy48&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" width="45%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mhdy48&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=58A6FF" width="44%" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mhdy84&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="41%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mhdy48&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="41%" />
 </div>
 
 <br/>
@@ -76,8 +83,8 @@
   <a href="mailto:mhdy48924@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-mhdy48924@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117&color=EA4335" />
   </a>&nbsp;&nbsp;
-  <a href="https://github.com/Mhdy84">
-    <img src="https://img.shields.io/badge/GitHub-Mhdy84-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=181717" />
+  <a href="https://github.com/Mhdy48">
+    <img src="https://img.shields.io/badge/GitHub-Mhdy48-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=181717" />
   </a>
 </div>
 
@@ -92,7 +99,7 @@
 
 <!-- 👁️ شمارنده بازدید -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mhdy84&label=visitors&color=58A6FF&style=flat-square&labelColor=0D1117" />
+  <img src="https://komarev.com/ghpvc/?username=Mhdy48&label=visitors&color=58A6FF&style=flat-square&labelColor=0D1117" />
 </div>
 <!-- 🌊 فوتر -->
 <div align="center">
